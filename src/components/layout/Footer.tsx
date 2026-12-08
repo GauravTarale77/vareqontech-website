@@ -72,7 +72,7 @@ export function Footer() {
         </div>
 
         {/* Founders */}
-        <div className="border-t border-[var(--color-border)] pt-7 mb-10">
+        {/* <div className="border-t border-[var(--color-border)] pt-7 mb-10">
           <p className="text-center text-sm font-semibold opacity-70 mb-6 tracking-wide uppercase">
             Meet the Founders
           </p>
@@ -100,7 +100,7 @@ export function Footer() {
               </Link>
             ))}
           </div>
-        </div>
+        </div> */}
 
         {/* Bottom bar */}
         <div className="border-t border-[var(--color-border)] pt-6 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-center">
